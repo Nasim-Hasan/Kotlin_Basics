@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/BankAccountProgram.iml" filepath="$PROJECT_DIR$/.idea/modules/BankAccountProgram.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/BankAccountProgram.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/BankAccountProgram.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/KotlinBasics.iml" filepath="$PROJECT_DIR$/.idea/modules/KotlinBasics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/KotlinBasics.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/KotlinBasics.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Kotlin_Basics.iml" filepath="$PROJECT_DIR$/.idea/Kotlin_Basics.iml" />
+    </modules>
+  </component>
+</project>
